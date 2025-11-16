@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Utility Box</string>
+    <string name="titleUtility">Utility Box</string>
+
+    <string name="nav_distance">Distance</string>
+    <string name="nav_time">Time</string>
+    <string name="nav_temp">Temperature</string>
+    <string name="nav_speed">Speed</string>
+
+    <string name="calculate">CALCULATE</string>
+    <string name="reset">RESET</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+</resources>

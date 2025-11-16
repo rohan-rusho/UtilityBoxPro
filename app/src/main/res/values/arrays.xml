@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="distance_units">
+        <item>Meter (m)</item>
+        <item>Kilometer (km)</item>
+        <item>Miles (mi)</item>
+        <item>Centimeter (cm)</item>
+    </string-array>
+
+    <string-array name="time_units">
+        <item>Seconds (s)</item>
+        <item>Minutes (min)</item>
+        <item>Hours (h)</item>
+    </string-array>
+
+    <string-array name="temp_units">
+        <item>Celsius (°C)</item>
+        <item>Fahrenheit (°F)</item>
+        <item>Kelvin (K)</item>
+    </string-array>
+
+    <string-array name="speed_units">
+        <item>m/s</item>
+        <item>km/h</item>
+        <item>mph</item>
+    </string-array>
+</resources>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Time Converter"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:padding="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Input Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/inputCardTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/titleTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Value" android:textStyle="bold" android:textColor="@color/purple_text"/>
+                <EditText
+                    android:id="@+id/inputTimeValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:hint="e.g. 3600"
+                    android:background="@drawable/rounded_input"
+                    android:inputType="numberDecimal"
+                    android:padding="8dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="From" android:textStyle="bold"
+                    android:layout_marginTop="10dp" android:textColor="@color/purple_text"/>
+                <Spinner
+                    android:id="@+id/spinnerFromTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:entries="@array/time_units"
+                    android:background="@drawable/rounded_input"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="To" android:textStyle="bold"
+                    android:layout_marginTop="10dp" android:textColor="@color/purple_text"/>
+                <Spinner
+                    android:id="@+id/spinnerToTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:entries="@array/time_units"
+                    android:background="@drawable/rounded_input"/>
+
+                <Button
+                    android:id="@+id/btnCalculateTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:text="CALCULATE"
+                    android:textColor="@color/white"
+                    android:background="@drawable/blue_gradient"
+                    android:layout_marginTop="12dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Result Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/resultCardTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/green_light"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/inputCardTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textTimeResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Result: --"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/textTimeInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:weightSum="3">
+
+                    <Button
+                        android:id="@+id/btnCopyTime"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="40dp"
+                        android:text="COPY"
+                        android:visibility="gone"/>
+
+                    <Button
+                        android:id="@+id/btnShareTime"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="40dp"
+                        android:text="SHARE"
+                        android:visibility="gone"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginEnd="6dp"/>
+
+                    <Button
+                        android:id="@+id/btnResetTime"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="40dp"
+                        android:text="RESET"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

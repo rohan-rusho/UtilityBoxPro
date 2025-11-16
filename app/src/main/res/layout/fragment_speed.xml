@@ -1,0 +1,154 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/titleSpeed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Speed Converter"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:padding="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/inputCardSpeed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/titleSpeed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Value" android:textStyle="bold" android:textColor="@color/purple_text"/>
+                <EditText
+                    android:id="@+id/inputSpeedValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:hint="e.g. 60"
+                    android:background="@drawable/rounded_input"
+                    android:inputType="numberDecimal"
+                    android:padding="8dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="From" android:layout_marginTop="10dp" android:textStyle="bold" android:textColor="@color/purple_text"/>
+                <Spinner
+                    android:id="@+id/spinnerFromSpeed"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:entries="@array/speed_units"
+                    android:background="@drawable/rounded_input"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="To" android:layout_marginTop="10dp" android:textStyle="bold" android:textColor="@color/purple_text"/>
+                <Spinner
+                    android:id="@+id/spinnerToSpeed"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:entries="@array/speed_units"
+                    android:background="@drawable/rounded_input"/>
+
+                <Button
+                    android:id="@+id/btnCalculateSpeed"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:text="CALCULATE"
+                    android:textColor="@color/white"
+                    android:background="@drawable/blue_gradient"
+                    android:layout_marginTop="12dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/resultCardSpeed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#D6DEDEDE"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/inputCardSpeed">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textSpeedResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Result: --"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/textSpeedInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"/>
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:weightSum="3">
+
+                    <Button
+                        android:id="@+id/btnCopySpeed"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:text="COPY"
+                        android:visibility="gone"/>
+
+                    <Button
+                        android:id="@+id/btnShareSpeed"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:visibility="gone"
+                        android:layout_weight="1"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginEnd="6dp"
+                        android:text="SHARE"/>
+
+                    <Button
+                        android:id="@+id/btnResetSpeed"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:text="RESET"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
